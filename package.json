@@ -3,7 +3,7 @@
   "description": "A plugin for DatoCMS that provides a searchable icon selector using Lucide Icons",
   "homepage": "https://github.com/seppealaerts/datocms-plugin-icon-selector",
   "private": false,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "Seppe Alaerts <hello@seppealaerts.be>",
   "license": "MIT",
   "type": "module",
@@ -30,8 +30,8 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "datocms-plugin-sdk": "^2.2.5",
-    "datocms-react-ui": "^2.2.5",
+    "datocms-plugin-sdk": "^2.5.0",
+    "datocms-react-ui": "^2.5.1",
     "lucide-react": "^0.552.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
@@ -42,6 +42,6 @@
     "@vitejs/plugin-react": "^4.3.1",
     "globals": "^15.9.0",
     "typescript": "^5.5.3",
-    "vite": "^5.4.1"
+    "vite": "^6.4.6"
   }
 }
